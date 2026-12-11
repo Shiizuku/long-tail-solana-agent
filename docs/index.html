@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TailCheck — Solana Token Due-Diligence Agent</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header>
+  <h1>🔎 TailCheck</h1>
+  <p>Solana token due-diligence agent. Paste a symbol or mint address — every figure is traced to CoinGecko market data or Solana mainnet, never invented.</p>
+  <form id="f"><input id="q" placeholder="e.g. JUP, BONK, or a Solana mint address…" autocomplete="off">
+  <button>Analyze</button></form>
+  <div class="chips">Try:
+    <button data-q="JUP">JUP</button><button data-q="BONK">BONK</button>
+    <button data-q="JUPyiwrYJFskUPiHa7hkeR8VUtKFoSYbKedZNsDvCN">JUP mint</button>
+    <button data-q="PYTH">PYTH</button>
+  </div>
+  <p id="status"></p>
+</header>
+<main id="out" hidden>
+  <section class="card" id="head"></section>
+  <section class="grid">
+    <div class="card"><h2>Risk score</h2><div id="gauge"></div><div id="factors"></div></div>
+    <div class="card"><h2>Price — 30 days</h2><canvas id="spark" width="520" height="180"></canvas><div id="market"></div></div>
+  </section>
+  <section class="grid">
+    <div class="card"><h2>Onchain (Solana RPC)</h2><div id="onchain"></div></div>
+    <div class="card"><h2>DEX pools &amp; peers</h2><div id="pools"></div><div id="peers"></div></div>
+  </section>
+  <section class="card"><h2>Agent memo</h2><div id="memo"></div>
+    <button id="copy">Copy memo (Markdown)</button> <button id="watch">＋ Watch this token</button></section>
+  <section class="card"><h2>Ask the agent</h2><div id="chatlog"></div>
+    <form id="chatf"><input id="chatq" placeholder="Why did it move? How risky is it? Who holds it?"><button>Ask</button></form></section>
+</main>
+<section class="card" id="watchcard"><h2>Watchlist — agent brief</h2><div id="watchlist">No watched tokens yet. Analyze one and add it; the brief re-checks moves on demand.</div>
+<button id="brief">Run watch brief</button></section>
+<footer>Data by CoinGecko API · Solana mainnet RPC · Not financial advice</footer>
+<script type="module" src="app.js"></script>
+</body></html>

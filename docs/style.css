@@ -1,0 +1,15 @@
+:root{--bg:#0d1117;--card:#161b22;--line:#30363d;--fg:#e6edf3;--dim:#8b949e;--acc:#14f195;--acc2:#9945ff}
+*{box-sizing:border-box}body{margin:0 auto;max-width:980px;padding:24px 16px;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,sans-serif}
+h1{margin:0;font-size:34px}header p{color:var(--dim)}
+form{display:flex;gap:8px;margin:16px 0 8px}input{flex:1;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:16px}
+button{padding:12px 18px;border:0;border-radius:10px;background:linear-gradient(90deg,var(--acc2),var(--acc));color:#0d1117;font-weight:700;cursor:pointer}
+.chips button{background:var(--card);color:var(--fg);border:1px solid var(--line);padding:6px 12px;font-weight:400}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.grid .card{margin:0}
+@media(max-width:720px){.grid{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font-size:14px}td{padding:7px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.big{font-size:28px;font-weight:700}.big small{font-size:15px;color:var(--dim)}
+.up{color:#3fb96b}.down{color:#d93a3a}.dim{color:var(--dim);font-size:14px}.mono{font-family:ui-monospace,monospace;font-size:13px;word-break:break-all}
+.bar{height:14px;background:#21262d;border-radius:7px;overflow:hidden}.bar div{height:100%}
+img{width:26px;height:26px;vertical-align:-5px;border-radius:50%}code{background:#21262d;padding:2px 6px;border-radius:6px}
+footer{color:var(--dim);text-align:center;padding:20px;font-size:14px}canvas{width:100%}
